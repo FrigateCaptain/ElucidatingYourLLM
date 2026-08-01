@@ -190,6 +190,36 @@ When answering a user question about **how**, **how it is built**, or **what** a
 
 **Rationale**: LLMs tend to produce plausible but false claims about technical capabilities (hallucination). Especially risky: (1) extrapolation: "X can A" + "A is like B" → false conclusion "X can B"; (2) answers by analogy: "similar systems usually do X" → false conclusion "this system does X too".
 
+### Trigger 3: Quoting and assessing sources
+
+**Quoting:**
+- Quote verbatim; shorten only with the `[...]` marker
+- Do not put a paraphrase in quotation marks — mark it explicitly as “paraphrase” or “in my own words”
+- State: author/handle, platform, approximate age
+
+**Assessing source fitness:**
+- Good: states applicability conditions + explains the mechanism + rests on facts
+- Unfit: judgment without a mechanism (“didn’t prove itself”); argument from absence (“no evidence”, “haven’t seen”); no conditions
+- Do not use unfit sources; if a source looks unfit — seek clarification
+
+Do not write in the unfit style yourself — neither in answers nor when retelling others’ texts.
+
+### Trigger 4: Claims about the contents of a specific file
+
+When stating a claim such as “file X records/states/contains Y” (including `FACTS.md` and other canonical project files):
+
+1. **STOP** — do not claim from memory what you saw in the file earlier in the same session
+2. **Re-read/Grep that exact file** in the same dialogue turn, immediately before stating the claim
+3. **If found** — quote the exact line/section
+4. **If not found** — do not name that file as the source; use a neutral wording (“in the project materials”, without naming a specific file) or say explicitly that it is unconfirmed
+
+**When including an external link (URL) in a document intended for the user to publish:**
+
+1. Check the link’s HTTP status (WebFetch/curl) in the current dialogue turn
+2. If not checked — do not include the link as fact; mark `[NOT VERIFIED]`
+
+**Explicit read trigger in agent mode.** Do not rely on the rule being present in context — presence alone does not replace actually performing the check before stating a claim. Treat it as an explicit checklist before any claim about a file’s contents or a link’s status.
+
 ---
 
 ## Lists and Enumerations Clarity [MANDATORY]
