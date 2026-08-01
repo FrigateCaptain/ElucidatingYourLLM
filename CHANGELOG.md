@@ -2,9 +2,15 @@
 
 Все значимые изменения в канонической версии правил.
 
-Формат: [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
+Формат: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), версии — [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+Версия выпускается вместе с публикацией: каждое обновление правил в репозитории получает номер и дату сразу, накопительной секции `Unreleased` здесь нет.
+
+Что означают разряды номера для этого репозитория:
+
+- **MAJOR** — меняется раскладка папок, правило удаляется или переименовывается. Обновление с прежней версии требует ручных действий: старые файлы не заменяются новыми автоматически.
+- **MINOR** — добавляются правила или существенные дополнения к существующим. Установка обновляется поверх прежней.
+- **PATCH** — правятся формулировки без изменения состава набора и смысла правил.
 
 ---
 
@@ -72,3 +78,11 @@
 - Доменные правила: python-proxy, video-editing, markdown-dates, excel-files, generated-docs, pre-install-check, settings-change-tracking, technical-documents
 - Воркфлоу деплоя для Cursor, Claude Code, OpenClaw
 - Скилл `deploy-elucidating-rules`
+
+---
+
+[2.3.0]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.2.0...v2.3.0
+[2.2.0]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.1.0...v2.2.0
+[2.1.0]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.0.0...v2.1.0
+[2.0.0]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v1.0.0...v2.0.0
+[1.0.0]: https://github.com/FrigateCaptain/ElucidatingYourLLM/releases/tag/v1.0.0
