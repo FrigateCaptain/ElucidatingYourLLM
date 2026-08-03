@@ -145,6 +145,23 @@ Other models may work well too, but may require additional tuning or supplementa
 
 **When extending or adding new rules with AI:** it is critically important to use the most capable model available (e.g., Opus 4.6). Rule quality and consistency across the ruleset depend on the model's ability to reason about complex behavioral constraints — weaker models produce lower-quality rules that may conflict with or undermine existing ones, or simply fail to produce the intended effect.
 
+### Rules + structure
+
+> Rules tell the LLM *how* to work. Structure tells it *where* things live.
+> Together they make the workspace predictable — for you and for the assistant.
+
+This repository is the rules side. Its logical counterpart is a structure template with types for data, folders, and files
+[`00_Hum-Mach_Readable_StructureTemplate`](https://github.com/FrigateCaptain/00_Hum-Mach_Readable_StructureTemplate)
+It helps you:
+- split the whole set of folders into types,
+- add key files that bring clarity,
+- and do this by AI hands (AI auto-deploy is included)
+
+The result is a structure arranged so that both you and your LLM assistant understand — where things live, why, and find what you need the first time.
+
+Rules define the LLM assistant’s behavior; the structure template defines the layout of the workspace where those rules operate.
+You can use either alone; together, the assistant both behaves more predictably and finds documents where they are expected.
+
 ---
 
 ## RU · Что это такое?
@@ -264,7 +281,24 @@ EN-версии на ~12–15% компактнее RU.
 
 **При доработке и добавлении новых правил с помощью ИИ:** критически важно использовать наиболее старшую из доступных моделей (например, Opus 4.6). Качество правил и их согласованность с уже существующими зависят от способности модели рассуждать о сложных поведенческих ограничениях — более слабые модели генерируют правила худшего качества, которые могут конфликтовать с уже имеющимися или подрывать их действие, или даже просто не давать нужный эффект.
 
+### Правила + структура
+
+> Правила говорят LLM *как* работать. Структура говорит *где* что лежит.
+> Вместе они делают workspace предсказуемым и для вас, и для ассистента.
+
+Этот репозиторий — сторона правил. Логическое дополнение к нему — структурный шаблон с типами данных, папок и файлов
+[`00_Hum-Mach_Readable_StructureTemplate`](https://github.com/FrigateCaptain/00_Hum-Mach_Readable_StructureTemplate)
+Он помогает:
+- всё множество папок разбить на типы,
+- дополнить их ключевыми файлами, добавляющими ясность,
+- и сделать это руками ии (есть ии-автодеплой)
+
+И в итоге структура будет устроена так, чтобы и вы, и ваш LLM-ассистент понимали — где что лежит, почему, и находили нужное с первого раза.
+
+Правила задают поведение LLM-ассистента, а структурный шаблон задаёт разметку рабочей среды, в которой эти правила работают.
+Можно использовать по отдельности; вместе ассистент и ведёт себя предсказуемее, и находит документы в ожидаемых местах.
+
 ---
 
 *Создан: 21 марта 2026*  
-*Актуализирован: 25 марта 2026, 00:15*
+*Актуализирован: 3 августа 2026, 14:02*
