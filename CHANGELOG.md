@@ -14,6 +14,14 @@
 
 ---
 
+## [2.3.2] — 2026-08-17
+
+### Изменено
+
+- README (EN и RU): формулировка связки «правила + структура» — разметка среды «где что лежит» и передача контекста «в долгую»; согласовано с README публичного шаблона структуры
+
+---
+
 ## [2.3.1] — 2026-08-03
 
 ### Добавлено
@@ -88,6 +96,7 @@
 
 ---
 
+[2.3.2]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.3.1...v2.3.2
 [2.3.1]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.3.0...v2.3.1
 [2.3.0]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.2.0...v2.3.0
 [2.2.0]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.1.0...v2.2.0

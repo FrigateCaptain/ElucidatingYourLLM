@@ -147,7 +147,7 @@ Other models may work well too, but may require additional tuning or supplementa
 
 ### Rules + structure
 
-> Rules tell the LLM *how* to work. Structure tells it *where* things live.
+> Rules tell the LLM *how* to work. Structure lays out the workspace — *where* things live — and keeps context reliably transferable over time.
 > Together they make the workspace predictable — for you and for the assistant.
 
 This repository is the rules side. Its logical counterpart is a structure template with types for data, folders, and files
@@ -283,7 +283,7 @@ EN-версии на ~12–15% компактнее RU.
 
 ### Правила + структура
 
-> Правила говорят LLM *как* работать. Структура говорит *где* что лежит.
+> Правила говорят LLM *как* работать. Структура задает разметку рабочей среды «где что лежит» и обеспечивает надежную передачу контекста «в долгую».
 > Вместе они делают workspace предсказуемым и для вас, и для ассистента.
 
 Этот репозиторий — сторона правил. Логическое дополнение к нему — структурный шаблон с типами данных, папок и файлов
@@ -301,4 +301,4 @@ EN-версии на ~12–15% компактнее RU.
 ---
 
 *Создан: 21 марта 2026*  
-*Актуализирован: 3 августа 2026, 14:02*
+*Актуализирован: 17 августа 2026, 16:55*
