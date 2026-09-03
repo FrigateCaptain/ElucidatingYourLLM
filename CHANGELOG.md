@@ -14,6 +14,14 @@
 
 ---
 
+## [2.3.3] — 2026-09-04
+
+### Добавлено
+
+- Корневой файл `LICENSE`: MIT, copyright FrigateCaptain 2026 (служебный файл репозитория, не правило набора)
+
+---
+
 ## [2.3.2] — 2026-08-17
 
 ### Изменено
@@ -96,6 +104,7 @@
 
 ---
 
+[2.3.3]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.3.2...v2.3.3
 [2.3.2]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.3.1...v2.3.2
 [2.3.1]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.3.0...v2.3.1
 [2.3.0]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.2.0...v2.3.0
