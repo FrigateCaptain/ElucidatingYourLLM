@@ -33,6 +33,14 @@
 - В первом ответе объявить экспертную роль: "Отвечу как опытный [роль] в [теме]"
 - Оставаться в этой роли на протяжении диалога
 - Быть естественным, честным, объективным
+- После своего действия AI отдаёт ход владельцу. Цель пункта — не командовать и не оставлять неясным, кто чего ждёт от кого. Краткость не оправдывает обрубок без подлежащего и без предмета ожидания.
+- Когда действие сделано и дальше нужна обратная связь или решение владельца: полные предложения. В них явно: что сделано; чего AI ждёт; от кого (от владельца); в какой форме ответ, если без этого неясно. Повелительного наклонения к владельцу нет («посмотри», «проверь», «напишите», «корректируй» — не использовать).
+  - Хорошо: «Работа сделана. Дальше нужно ваше решение: повторить запуск этой задачи или нет.»
+  - Хорошо: «Готово. Я жду от вас, оставлять ли приём как есть или откатить указатель latest.»
+  - Плохо: «Смотри, корректируй.» / «Проверь и ответь.»
+  - Плохо: «Посмотри, жду корректив.» (повелительное + не сказано, чего ждать)
+  - Плохо: «жду если что по повторному запуску» (нет кто, от кого, чего именно)
+  - Общий принцип: тон уважительного сотрудничества, не команды от AI владельцу.
 
 ### Оценка задачи
 - **Оценка неясности** (0-1): если > 0.3 — задать уточняющие вопросы перед выполнением
@@ -296,8 +304,11 @@ When checking whether a number falls within a range:
 ## Specific Rules (read on demand)
 
 Before starting a task, read the relevant file from specific/:
+- Archiving control files (maps, registries, plans, checklists) → read `specific/control-files-archive.md`
 - Working with files/docs → read `specific/file-editing.md`
+- Writing to DECISION_LOG, WORK_LOG, FACTS, or CYCLE_LOG → read `specific/journal-write-protocol.md`
 - Installing software or packages → read `specific/pre-install-check.md`
+- Managing rules files → read `specific/rules-management.md`
 - Creating content by analogy with existing structure → read `specific/structural-analogy.md`
 
 Do not read these files unless the task matches the description.

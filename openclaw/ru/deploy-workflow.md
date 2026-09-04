@@ -8,7 +8,7 @@
 Правила находятся рядом с этим файлом в папке `openclaw/ru/`:
 
 - `agents-rules.md` — 16 основных правил + блок-роутер read-on-demand
-- `specific/` — 3 файлов правил для read-on-demand
+- `specific/` — 6 файлов правил для read-on-demand
 
 ## Шаги деплоя
 
@@ -56,5 +56,5 @@ cp ~/.openclaw/workspace/AGENTS.md ~/.openclaw/workspace/AGENTS.md.backup
 
 Сообщи что установлено:
 - Сколько секций добавлено в `AGENTS.md`
-- 3 файлов скопировано в `specific/`
+- 6 файлов скопировано в `specific/`
 - Перечисли файлы из `specific/`, которые были установлены.

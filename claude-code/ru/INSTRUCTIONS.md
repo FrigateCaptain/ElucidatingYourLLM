@@ -1,6 +1,6 @@
 # Claude Code: установка правил
 
-Правила для Claude Code из **ElucidatingYourLLM** (19 правил: 16 основных + 3 по условию).
+Правила для Claude Code из **ElucidatingYourLLM** (22 правил: 16 основных + 6 по условию).
 
 
 
@@ -29,6 +29,9 @@ AI проверит конфликты с вашим текущим `CLAUDE.md`,
 
 ## Состав правил
 
+- `.claude/rules/control-files-archive.md`
 - `.claude/rules/file-editing.md`
+- `.claude/rules/journal-write-protocol.md`
 - `.claude/rules/pre-install-check.md`
+- `.claude/rules/rules-management.md`
 - `.claude/rules/structural-analogy.md`

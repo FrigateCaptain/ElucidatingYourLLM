@@ -1,6 +1,6 @@
 # Cursor: установка правил
 
-Правила для Cursor IDE из **ElucidatingYourLLM** (19 правил: 16 основных + 3 по условию).
+Правила для Cursor IDE из **ElucidatingYourLLM** (22 правил: 16 основных + 6 по условию).
 
 
 
@@ -29,6 +29,9 @@ AI проверит конфликты с вашими текущими прав
 
 ## Состав правил
 
+- `.cursor/rules/control-files-archive.mdc`
 - `.cursor/rules/file-editing.mdc`
+- `.cursor/rules/journal-write-protocol.mdc`
 - `.cursor/rules/pre-install-check.mdc`
+- `.cursor/rules/rules-management.mdc`
 - `.cursor/rules/structural-analogy.mdc`

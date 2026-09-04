@@ -14,6 +14,18 @@
 
 ---
 
+## [2.4.0] — 2026-09-04
+
+### Добавлено
+- `Control Files Archive` — архивация управляющих файлов (устаревшая версия в `архив/`, двусторонние ссылки) — RU и EN, все три платформы
+- `Journal Write Protocol` — один субагент / один журнал / один жанр; отказ вместо подгонки под ближайший жанр — RU и EN, все три платформы
+- `Rules Management` вошло в набор principal (раньше только advanced): процесс буфера, changelog без досочинения полей META — RU и EN, все три платформы
+
+### Изменено
+- `AI Response Formats and Style`: мягкий тон при передаче хода владельцу — полные предложения, без повелительного наклонения — RU и EN, все три платформы
+
+---
+
 ## [2.3.3] — 2026-09-04
 
 ### Добавлено
@@ -104,6 +116,7 @@
 
 ---
 
+[2.4.0]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.3.3...v2.4.0
 [2.3.3]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.3.2...v2.3.3
 [2.3.2]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.3.1...v2.3.2
 [2.3.1]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.3.0...v2.3.1

@@ -1,6 +1,6 @@
 # OpenClaw: установка правил
 
-Правила для OpenClaw из **ElucidatingYourLLM** (19 правил: 16 основных + 3 по необходимости).
+Правила для OpenClaw из **ElucidatingYourLLM** (22 правил: 16 основных + 6 по необходимости).
 
 
 
@@ -34,6 +34,9 @@ AI прочитает ваш текущий `AGENTS.md`, выявит перес
 
 ## Состав правил
 
+- `specific/control-files-archive.md`
 - `specific/file-editing.md`
+- `specific/journal-write-protocol.md`
 - `specific/pre-install-check.md`
+- `specific/rules-management.md`
 - `specific/structural-analogy.md`
