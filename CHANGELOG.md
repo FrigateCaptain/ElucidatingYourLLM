@@ -14,6 +14,23 @@
 
 ---
 
+## [2.6.0] — 2026-10-11
+
+### Добавлено
+
+- `Command Exit Classification` — код завершения 0 не означает, что результат совпал с ожиданием агента — RU и EN, все три платформы
+- `Owner Choice Questions and Explanations` — вопрос выбора и пояснение развёрнутым блоком — RU и EN, все три платформы
+- `Owner Hands Instructions` — инструкция для рук владельца — RU и EN, все три платформы
+- `Owner Reply Content` — состав реплики владельцу — RU и EN, все три платформы
+- `Owner Reply Wording` — деятель, статус, ярлыки, словарь, мнение вместо рекомендации — RU и EN, все три платформы
+- Английские пары к правилам, которые в RU уже были: Confidentiality in Outputs, Disambiguation Triggers, Epistemic Honesty, Task Requirements Check, Transcription Fidelity; companion `task-requirements` — EN, все три платформы
+
+### Изменено
+
+- Существенные дополнения к AI Mandatory Requirements, AI Response Formats and Style, Autonomy Boundaries, Context and Code Grounding, Diagnostic Thoroughness, Execution, Not Instruction, Information Verification, Lists and Enumerations Clarity, Rules Management, Self-Reflection — RU и EN, все три платформы
+- README, раздел совместимости с моделями: корпус проверен и доработан под модели до Opus 5.5 и Sonnet 5.5 включительно; хорошие результаты на GPT 5.4, 5.5 и 5.6 семейства luna-terra-sol — RU и EN
+- Стал много эксплуатировать доставшуюся «по дешевке» модель Grok 4.7 (он доступен в большом объёме внутри Cursor), и выяснилось, что эта модель гораздо более буквально воспринимает правила. Поэтому обновлённый корпус правил содержит правки, которые чрезмерную жёсткость для этой модели убавляют; работа более старших моделей при этом остаётся нормальной.
+
 ## [2.4.0] — 2026-09-04
 
 ### Добавлено
@@ -116,6 +133,7 @@
 
 ---
 
+[2.6.0]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.4.0...v2.6.0
 [2.4.0]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.3.3...v2.4.0
 [2.3.3]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.3.2...v2.3.3
 [2.3.2]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.3.1...v2.3.2

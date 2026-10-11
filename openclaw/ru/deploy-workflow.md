@@ -7,7 +7,7 @@
 Ты помогаешь пользователю установить правила OpenClaw из репозитория ElucidatingYourLLM.
 Правила находятся рядом с этим файлом в папке `openclaw/ru/`:
 
-- `agents-rules.md` — 16 основных правил + блок-роутер read-on-demand
+- `agents-rules.md` — 21 основных правил + блок-роутер read-on-demand
 - `specific/` — 6 файлов правил для read-on-demand
 
 ## Шаги деплоя

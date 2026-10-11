@@ -37,7 +37,7 @@ If a rule mixes unrelated topics — split into separate files with their own gl
 
 A good target for one rule is up to 50 lines. This is not a hard limit, but a rule that fits in ~50 lines is usually focused and easy to read.
 
-If a rule exceeds ~500 lines — ask the user: "Rule [name] has [N] lines. Consider splitting or shortening. Proceed?" The user decides.
+If a rule exceeds ~500 lines — ask the user: "Rule [name] has [N] lines. Whether to split it or shorten it is your decision. Show how that could be done?" The user decides.
 
 ## No duplication
 

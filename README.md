@@ -137,7 +137,9 @@ EN versions are ~12–15% more compact than RU.
 
 ### Model compatibility
 
-The ruleset was developed and tested primarily on **Claude Opus 4.6** and **Claude Sonnet 4.6**. These are the models the rules were written for — and where they perform at their best.
+The main ruleset was developed and tested on **Claude Opus 4.6** and **Claude Sonnet 4.6**, later checked and revised for later models, up to and including **Opus 5.5** and **Sonnet 5.5**; the rules were written for these models and show their best result on them; good results also on **GPT 5.4**, **5.5**, and **5.6** of the luna-terra-sol family.
+
+I started using a lot the Grok 4.7 model that came on the cheap (it is available in a large volume inside Cursor), and it turned out that this model takes the rules much more literally. So the updated ruleset contains edits that ease the excessive strictness for this model; the work of the more senior models stays normal.
 
 Other models may work well too, but may require additional tuning or supplementary rules to get the same level of compliance.
 
@@ -273,7 +275,9 @@ EN-версии на ~12–15% компактнее RU.
 
 ### Совместимость с моделями
 
-Основной корпус правил разрабатывался и тестировался на **Claude Opus 4.6** и **Claude Sonnet 4.6** — именно под эти модели они написаны и на них показывают максимальный результат.
+Основной корпус правил разрабатывался и тестировался на **Claude Opus 4.6** и **Claude Sonnet 4.6**, позже проверен и доработан под более поздние модели, до **Opus 5.5** и **Sonnet 5.5** включительно; под эти модели они написаны и показывают максимальный результат; также хорошие результаты - на моделях **GPT 5.4**, **5.5** и **5.6** семейства luna-terra-sol.
+
+Стал много эксплуатировать доставшуюся «по дешевке» модель Grok 4.7 (он доступен в большом объёме внутри Cursor), и выяснилось, что эта модель гораздо более буквально воспринимает правила. Поэтому обновлённый корпус правил содержит правки, которые чрезмерную жёсткость для этой модели убавляют; работа более старших моделей при этом остаётся нормальной.
 
 Другие модели тоже работают, но могут потребовать дополнительной настройки или дополнительных правил для достижения того же уровня соблюдения.
 
@@ -301,4 +305,4 @@ EN-версии на ~12–15% компактнее RU.
 ---
 
 *Создан: 21 марта 2026*  
-*Актуализирован: 17 августа 2026, 16:55*
+*Актуализирован: 11 октября 2026, 12:35*

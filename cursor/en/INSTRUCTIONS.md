@@ -1,6 +1,6 @@
 # Cursor: установка правил
 
-Правила для Cursor IDE из **ElucidatingYourLLM** (17 правил: 11 основных + 6 по условию).
+Правила для Cursor IDE из **ElucidatingYourLLM** (27 правил: 21 основных + 6 по условию).
 
 
 
