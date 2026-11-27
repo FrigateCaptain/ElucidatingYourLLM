@@ -14,6 +14,18 @@
 
 ---
 
+## [3.0.0] — 2026-11-28
+
+### Изменено
+
+- Существенные дополнения и правки смысла: AI Mandatory Requirements, AI Response Formats and Style, Autonomy Boundaries, Context and Code Grounding, Diagnostic Thoroughness, File Editing, Information Verification, Journal Write Protocol, Lists and Enumerations Clarity, Number Range Validation, Owner Choice Questions and Explanations, Owner Hands Instructions, Owner Reply Content, Owner Reply Wording, Pre-Installation Compatibility Check, Rules Management, Structural Analogy, Task Requirements Check — RU и EN, все три платформы
+- В Owner Reply Wording раздел «Исключение, которое включает владелец» заменён разделом «Действие, которое агент делает только по слову владельца» — RU и EN, все три платформы
+- Счётчик в `INSTRUCTIONS.md` и `deploy-workflow.md`: 27 правил (21 основных и 6 по условию) стало 26 (20 основных и 6 по условию) — RU и EN, все три платформы
+
+### Удалено
+
+- `Self-Reflection` — раздел `## Self-Reflection [MANDATORY]` убран из собранных `.cursorrules`, `CLAUDE.md` и `agents-rules.md` — RU и EN, все три платформы
+
 ## [2.6.0] — 2026-10-11
 
 ### Добавлено
@@ -133,6 +145,7 @@
 
 ---
 
+[3.0.0]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.6.0...v3.0.0
 [2.6.0]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.4.0...v2.6.0
 [2.4.0]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.3.3...v2.4.0
 [2.3.3]: https://github.com/FrigateCaptain/ElucidatingYourLLM/compare/v2.3.2...v2.3.3

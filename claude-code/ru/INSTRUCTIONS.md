@@ -1,6 +1,6 @@
 # Claude Code: установка правил
 
-Правила для Claude Code из **ElucidatingYourLLM** (27 правил: 21 основных + 6 по условию).
+Правила для Claude Code из **ElucidatingYourLLM** (26 правил: 20 основных + 6 по условию).
 
 
 

@@ -40,7 +40,7 @@ Do not write in `CYCLE_LOG.md`: approved, decided, accepted; file created; moved
 
 ## Table when an event is both a decision and work
 
-If the answers to (1) and (2) are both "yes", do not put one paragraph in two files. The parent agent makes a three-column table: event; wording for `DECISION_LOG.md`; wording for `WORK_LOG.md`. The parent shows the table to the owner in chat. The owner approves it with a reply in the same chat. Write to disk only after that reply. The `WORK_LOG.md` cell references the decision and does not repeat its text.
+If the answers to (1) and (2) are both "yes", the agent records the event in two different paragraphs: the decision in `DECISION_LOG.md`, the action in `WORK_LOG.md`. The paragraph in `WORK_LOG.md` refers to the decision and does not repeat its text. If the agent is unsure which journal the event belongs to, or there is another wording, the agent first asks the owner in chat and writes after the answer. If there is no doubt and no other wording, the agent writes at once. In the same turn the agent tells the owner in chat, verbatim, what was written in `DECISION_LOG.md` and what was written in `WORK_LOG.md`. The agent sets out the text of each record in chat as a Markdown quotation: each line starts with `> `, and before the quotation there is a line with the journal file name. The report of the record is thus visually separate from the main text of the reply. If the owner has not answered, the record stays as it is. If the owner corrected it, the agent puts that correction into the journal.
 
 The table is not needed if the event answers only one of (1) or (2), or if it is only a cycle run (question 3).
 

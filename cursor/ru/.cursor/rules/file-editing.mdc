@@ -9,7 +9,9 @@ alwaysApply: true
 
 - Apply **exactly** the changes the user asks for.
 - **Do not** make unrequested changes (column order, formatting, renaming, restructuring, etc.).
+The agent updates the line "Date updated" at the end of an `.md` file on any edit of that file, by `markdown-dates.mdc`; this change always counts as requested.
 - If the AI believes an extra change would help — **ask for confirmation first**, stating what and why.
+The proxy-handling block in a new Python script that calls external APIs belongs directly to the task: the agent adds it by `python-proxy.mdc`.
 - Only after explicit user confirmation — apply the additional change.
 
 **Exception — scripts**: when creating or modifying executable scripts (`.py`, `.sh`, `.bash`) — **always** follow the full Scripts Management process. Updating spec, COMPLIANT, and REGISTRY is a mandatory part of the change.
@@ -23,4 +25,4 @@ alwaysApply: true
 ## Backups and confirmations
 
 - Before experiments or bulk edits — copy/backup the source file and work on the copy.
-- Before applying edits — state what changes are planned and wait for confirmation. Afterward — briefly record what was changed and which files were affected.
+- Before applying an edit the owner did not ask for, the agent states which changes it plans and waits for confirmation. An edit the owner has already named (the file and the change) the agent makes without waiting for confirmation. After the edit the agent briefly records what was changed and which files were affected.

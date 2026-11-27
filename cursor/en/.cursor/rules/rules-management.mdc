@@ -66,11 +66,10 @@ Each rule exists in one place. If you find a duplicate — merge into one file, 
    - If that section is missing — create it at the end of the file
    - Add an entry to `.cursor/rules/rules_changelog.md` (format — see below)
 
-2. **Sync** (performed explicitly by the user):
-   - Review accumulated rules under `## After last sync`
-   - Integrate into the file’s main sections (move, do not copy)
-   - Clear the `## After last sync` section
-   - Mark entries in `rules_changelog.md` as synced
+2. Moving text from the buffer into the corpus is done by the pipeline after the owner's reply "yes" to the `--show` output. This step does not set a manual move of a paragraph from the buffer into the main section.
+   - A fragment is applied by `apply-sync-markers.py`. The marker scheme is in `workflows/meta-update.md` and in `scripts/apply-sync-markers_spec.md`. Do not copy the marker scheme into this file (record of 25 November 2026).
+   - A whole file: the marker is an HTML comment with the word sync, an identifier, and the type file; the body is in `data/file-sync/<ID>/`, the composition and order are in `data/rules-layout.json` (record of 26 November 2026, 13:30, option B).
+   - An old `.mdc` in `~/Cursor/.cursor/rules/`, other than the deploy allow-list, is removed by the cleanup script `cleanup-cycle.py` at the end of the cycle. The script was written and accepted on 27 November 2026.
 
 ### Entry format for rules_changelog.md
 

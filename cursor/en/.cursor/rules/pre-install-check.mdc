@@ -33,4 +33,4 @@ When installing new software (via a package manager, downloading binaries, snap,
    - Official documentation
    - If no explicit information — search the web: `"[app name] [version] system requirements linux"`
 
-**Reason**: Installing incompatible software causes errors (e.g. `GLIBC_2.36 not found`), wastes time on diagnosis, and may require removal.
+**Sign of a skipped check**: an error of the form `GLIBC_2.36 not found` when the installed program is started. On seeing it, the agent compares the requirements by items 1–2 and tells the owner about the conflict by item 3.
